@@ -43,4 +43,7 @@ This is an ongoing Data Analytics project focused on cleaning, transforming, and
 <escape>🚧</escape> Work in Progress
 
 ## Author
-Data Analytics Learner
+
+## Author
+Madasamy P
+GitHub: [@Madasamy0007](https://github.com/Madasamy0007)
